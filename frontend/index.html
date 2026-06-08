@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logix | Enterprise Engine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-dark">
+    <canvas id="lux-ballpit" class="c-bg-canvas"></canvas>
+
+    <main class="l-container">
+        <section class="c-panel">
+            <h1 class="c-brand">Logix</h1>
+            <form id="routing-form" class="c-form">
+                <input type="text" id="origem" class="c-input" placeholder="Origem" required autocomplete="off">
+                <input type="text" id="destino" class="c-input" placeholder="Destino" required autocomplete="off">
+                <button type="submit" class="c-button">Calcular</button>
+            </form>
+        </section>
+    </main>
+
+    <section id="result-area" class="c-result-modal" style="display: none;">
+        <div class="c-result__glass">
+            <button type="button" id="close-modal" class="c-close-btn"><i class="ph ph-x"></i></button>
+            <p class="c-result__caption">Distância:</p>
+            <span id="route-result">--</span> <span class="c-result__unit">km</span>
+        </div>
+    </section>
+
+    <script src="ballpit.js" type="module"></script>
+    <script src="app.js" type="module"></script>
+</body>
+</html>

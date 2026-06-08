@@ -1,0 +1,42 @@
+:root {
+    --bg-deep: #030303;
+    --glass-base: rgba(255, 255, 255, 0.03);
+    --glass-border: rgba(255, 255, 255, 0.08);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background-color: var(--bg-deep);
+    color: #fff;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    width: 100vw; height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.c-bg-canvas { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -1; pointer-events: none; }
+
+.c-panel {
+    background: var(--glass-base);
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 2.5rem;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+    text-align: center;
+    width: 380px;
+}
+
+.c-brand { margin-bottom: 1.5rem; font-size: 2rem; font-weight: 600; }
+.c-form { display: flex; flex-direction: column; gap: 12px; }
+.c-input { width: 100%; padding: 16px; background: rgba(0,0,0,0.2); border: 1px solid var(--glass-border); border-radius: 12px; color: white; }
+.c-button { padding: 16px; background: white; color: black; border: none; border-radius: 12px; font-weight: 700; cursor: pointer; }
+
+.c-result-modal { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; display: flex; justify-content: center; align-items: center; background: rgba(0,0,0,0.7); backdrop-filter: blur(5px); z-index: 1000; }
+.c-result__glass { background: rgba(20,20,20,0.95); border: 1px solid var(--glass-border); border-radius: 30px; padding: 3rem; display: flex; flex-direction: column; align-items: center; gap: 10px; position: relative; min-width: 280px; }
+.c-close-btn { position: absolute; top: 15px; right: 15px; background: none; border: none; color: white; font-size: 1.5rem; cursor: pointer; }
+.c-result__caption { color: #737373; text-transform: uppercase; font-size: 0.75rem; }
+#route-result { font-size: 3rem; font-weight: 300; }

@@ -1,0 +1,16 @@
+{
+  "name": "logix-backend-api",
+  "version": "1.0.0",
+  "description": "Wrapper para orquestração de motor logístico C++",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
